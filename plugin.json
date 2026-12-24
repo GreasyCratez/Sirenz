@@ -1,0 +1,18 @@
+{
+  "name": "Sirenz",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Srnz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/sirenz-arm32.so",
+  "file64": "VST/sirenz-arm64.so",
+  "description": "Dub siren synthesizer: thirty-two siren cards from wails and whoops to lasers, bombs and foghorns, with a siren on the pads, a tape echo you can push into a howl, a spring tank, a stepped high-pass Big Knob, five speaker types and six big performance keys with a touch pad on the screen.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "sirenz",
+  "kind": "instrument",
+  "style": "experimental",
+  "family": "Synth",
+  "tags": ["dub", "sfx", "tape-echo", "spring", "lead", "monophonic"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}
